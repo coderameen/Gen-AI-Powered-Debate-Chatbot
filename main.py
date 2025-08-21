@@ -8,7 +8,7 @@ from dotenv import load_dotenv
 # Load environment variables
 load_dotenv()
 
-openai.api_key = os.getenv("OPENAI_API_KEY")
+openai.api_key = openai.api_key =  "ADD YOUR OPENAI KEY HERE.........."
 st.set_page_config(page_title="AI Debate Bot", page_icon="🤖")
 
 # Load CSS Styling
@@ -144,4 +144,5 @@ def main():
 
 if __name__ == "__main__":
     # streamlit run app.py
+
     main()
