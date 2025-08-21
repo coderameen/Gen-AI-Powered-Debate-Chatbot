@@ -1,0 +1,8 @@
+0. create the vertual environment:
+>>pip install virtualenv
+>>py -m venv myenv
+1.packages need to be installed (Run the below command):
+>>pip install openai streamlit python-dotenv
+2.Freeze the packages in requirements.txt
+>>pip freeze > requirements.txt
+
